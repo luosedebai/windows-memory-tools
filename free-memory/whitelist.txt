@@ -1,0 +1,9 @@
+# 游戏前内存清理 — 进程白名单
+# 一行一个进程名（写成 xxx.exe 也可以），# 开头是注释。
+# 写在这里 = 永远不会被结束；删掉 = 下次可能被结束。
+# 图形界面重选：FreeMemForGame.ps1 -EditWhitelist
+
+steam
+steamwebhelper
+wallpaper64
+obs64
